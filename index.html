@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>余顺的个人博客</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Noto Sans SC', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* 下雪背景 */
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 导航栏 */
+        nav {
+            position: fixed;
+            width: 100%;
+            background: rgba(255,255,255,0.95);
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        /* 英雄区域 */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            text-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        /* 技能展示 */
+        .skills {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #e8f0fe, #cfe8ff);
+        }
+
+        .skill-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            padding: 15px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .skill-icon {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #007bff;
+            color: white;
+            font-size: 24px;
+            margin-right: 20px;
+        }
+
+        /* 个人简介 */
+        .about {
+            padding: 100px 0;
+            background: white;
+        }
+
+        /* 联系方式 */
+        .contact {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #cfe8ff, #e8f0fe);
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="snow"></canvas>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href=" ">首页</a ></li>
+                <li><a href="#skills">技能</a ></li>
+                <li><a href="#about">简介</a ></li>
+                <li><a href="#contact">联系</a ></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="container hero-content">
+            <h1>余顺</h1>
+            <p>贵州中医药大学时珍学院学生 | 篮球/羽毛球/排球爱好者 | 运动与科技的探索者</p >
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">我的运动技能</h2>
+            <div class="skill-grid">
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fas fa-basketball-ball"></i></div>
+                    <div>
+                        <h3>篮球</h3>
+                        <p>擅长控球突破和中距离投篮，曾获校级新生杯篮球赛亚军</p >
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fas fa-badminton"></i></div>
+                    <div>
+                        <h3>羽毛球</h3>
+                        <p>精通后场杀球和网前小球技术，连续两年参加院级羽毛球赛</p >
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon"><i class="fas fa-volleyball-ball"></i></div>
+                    <div>
+                        <h3>排球</h3>
+                        <p>具备扎实的一传和二传能力，参与组建班级排球队</p >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <p>我是余顺，贵州中医药大学时珍学院的一名学生，热爱运动与科技的结合。在球场上，我是充满活力的篮球前锋、羽毛球爱好者和排球组织者；在课堂上，我专注于中医药知识的学习。通过运动，我培养了团队协作精神和坚韧不拔的毅力，这些品质也融入到了我的学习和生活中。</p >
+                <p>希望通过这个博客，既能记录我的运动成长历程，也能分享中医药学习的心得，让更多人了解传统医学与现代生活的融合之美。</p >
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">联系方式</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>联系电话：198-0865-4690</p >
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>邮箱：yushun@exam
